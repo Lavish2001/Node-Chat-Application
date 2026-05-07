@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Welcome</title>
+  <link rel='stylesheet' href='../stylesheets/welcome.css' />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Socket IO -->
+  <script src="https://zr2nmq8h-8000.inc1.devtunnels.ms/socket.io/socket.io.js"></script>
+
+</head>
+
+<body>
+
+  <div class="bg"></div>
+
+  <div class="dashboard">
+
+    <div class="welcome">
+      <h2>Welcome back, <span id="show-name"></span> 👋</h2>
+    </div>
+
+    <div class="main">
+      <!-- tabs -->
+      <input type="radio" name="mainTab" id="onlineTab" checked>
+      <input type="radio" name="mainTab" id="chatTab">
+
+      <div class="tabs">
+        <label for="onlineTab">Online Users</label>
+        <label for="chatTab">Conversations</label>
+      </div>
+
+      <!-- content -->
+      <div class="content">
+
+        <!-- ONLINE USERS -->
+        <div class="section online-users">
+          <div class="list">
+            <div class="no-online">🔴 No Active Users</div>
+          </div>
+        </div>
+
+        <!-- CONVERSATIONS -->
+        <div class="section conversations">
+          <div class="list">
+            <div class="no-chat">🚫 No Chats Found</div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- CHAT UI -->
+    <div class="chat-container hidden">
+
+      <div class="chat-header">
+        <button id="backBtn">⬅</button>
+
+        <div class="chat-user">
+          <span class="online-username" id="chat-user"></span>
+          <div id="seenStatus" class="seen-status hidden"></div>
+        </div>
+
+      </div>
+
+      <div class="messages" id="messages">
+        <div class="no-message">🚫 No Messages Found</div>
+      </div>
+      <div class="chat-input">
+        <input type="text" id="messageInput" placeholder="Type a message..." />
+        <button id="sendBtn">Send</button>
+      </div>
+
+    </div>
+  </div>
+
+  </div>
+
+  </div>
+
+  <script src="../javascripts/welcome.js"></script>
+
+</body>
+
+</html>

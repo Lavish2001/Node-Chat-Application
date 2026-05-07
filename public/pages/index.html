@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Login | Signup</title>
+  <link rel='stylesheet' href='../stylesheets/index.css' />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+  <div class="bg"></div>
+
+  <div class="card">
+
+    <!-- toggle -->
+    <input type="radio" name="tab" id="loginTab" checked>
+    <input type="radio" name="tab" id="signupTab">
+
+    <!-- tabs -->
+    <div class="tabs">
+      <label for="loginTab">Login</label>
+      <label for="signupTab">Signup</label>
+    </div>
+
+    <!-- forms container -->
+    <div class="forms">
+
+      <!-- login -->
+      <div class="form login-form">
+        <input id="loginEmail" type="email" placeholder="Email">
+        <input id="loginPassword" type="password" placeholder="Password">
+        <button id="loginBtn">Login</button>
+      </div>
+
+      <!-- signup -->
+      <div class="form signup-form">
+        <input id="firstName" type="text" placeholder="First Name">
+        <input id="lastName" type="text" placeholder="Last Name">
+        <input id="signupEmail" type="email" placeholder="Email">
+        <input id="signupPassword" type="password" placeholder="Password">
+        <button id="signupBtn">Create Account</button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="../javascripts/index.js"></script>
+
+</body>
+
+</html>

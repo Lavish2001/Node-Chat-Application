@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #050510, #1a1a40);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+/* subtle background */
+.bg {
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  background: radial-gradient(circle, rgba(108,99,255,0.25), transparent 70%);
+}
+
+/* card */
+.card {
+  position: relative;
+  width: 440px;          /* BIGGER */
+  height: 520px;         /* FIXED HEIGHT */
+  padding: 40px;
+  background: rgba(255,255,255,0.07);
+  backdrop-filter: blur(18px);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* hide radios */
+input[type="radio"] {
+  display: none;
+}
+
+/* tabs */
+.tabs {
+  display: flex;
+  margin-bottom: 30px;
+}
+
+.tabs label {
+  flex: 1;
+  text-align: center;
+  padding: 12px;
+  cursor: pointer;
+  opacity: 0.4;
+  transition: 0.3s;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+#loginTab:checked ~ .tabs label[for="loginTab"],
+#signupTab:checked ~ .tabs label[for="signupTab"] {
+  opacity: 1;
+  border-bottom: 2px solid #6c63ff;
+}
+
+/* form wrapper */
+.forms {
+  flex: 1;
+  position: relative;
+}
+
+/* forms */
+.form {
+  position: absolute;
+  inset: 0;
+  display: none;
+  animation: fade 0.35s ease;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+#loginTab:checked ~ .forms .login-form {
+  display: block;
+}
+
+#signupTab:checked ~ .forms .signup-form {
+  display: block;
+}
+
+input {
+  width: 100%;
+  margin-bottom: 16px;
+  padding: 13px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255,255,255,0.14);
+  color: white;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+input:focus {
+  background: rgba(255,255,255,0.18);
+}
+
+/* button */
+button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: #6c63ff;      /* SOLID, CLEAN */
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.25s;
+}
+
+button:hover {
+  background: #7a73ff;
+}
